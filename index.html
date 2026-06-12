@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Little Removals Company — Friendly, family-run removals in Cheltenham</title>
+  <meta name="description" content="Family-run removals specialists in Cheltenham and across the South West. Larger homes a speciality, packing and storage available — often around half the price of the big firms. Get a free quote." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="images/pexels-ketut-subiyanto-4246098.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="images/logo4.png" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="top">
+    <div class="wrap header__inner">
+      <a class="header__logo" href="#top" aria-label="The Little Removals Company — home">
+        <img class="logo--light" src="images/logo1.png" alt="The Little Removals Company logo" width="1342" height="487" />
+        <img class="logo--dark" src="images/logo2.png" alt="The Little Removals Company logo" width="1342" height="487" />
+      </a>
+
+      <nav class="header__nav" id="primary-nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#prices">Prices</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#tips">Moving tips</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn--primary" href="#contact">Get a quote</a>
+      </nav>
+
+      <a class="btn btn--primary header__cta" href="#contact">Get a free quote</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__media">
+        <img src="images/pexels-ketut-subiyanto-4246098.jpg" alt="A sofa carefully wrapped in protective sheeting beside neatly stacked moving boxes, ready for collection." fetchpriority="high" />
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="wrap hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Family-run · Cheltenham &amp; the South West</p>
+          <h1>Moving house? Leave the heavy lifting to us.</h1>
+          <p class="hero__sub">Friendly, family-run removals specialists for homes of every size — often at around half the price of the big premium firms. No job too big, no job too small.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#contact">Get a free quote</a>
+            <a class="btn btn--ghost btn--lg" href="tel:+441242650110">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              01242 650110
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRUST STRIP ===================== -->
+    <section class="trust" aria-label="Why customers trust us">
+      <div class="wrap trust__inner">
+        <span class="trust__item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> As seen on <strong>DIY SOS</strong></span>
+        <span class="trust__item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> <strong>Move Assured</strong> members</span>
+        <span class="trust__item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg> Fully insured</span>
+        <span class="trust__item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4"/><path d="M4 6v12c0 1.1.9 2 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg> Beat-any-quote <strong>Price Promise</strong></span>
+        <span class="trust__item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> <strong>40 years</strong> of experience</span>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURE TRIO ===================== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="eyebrow">Three things we're known for</p>
+          <h2>Big moves, small fuss.</h2>
+        </div>
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+            <h3>Specialists in larger homes</h3>
+            <p>Four-bedroom houses and up are our speciality. Our jumbo Luton vans move more than you'd think — one fits an average 3-bed; two will clear a 5–6 bed. It's all in the packing.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg></div>
+            <h3>We'll do your packing too</h3>
+            <p>Hate the thought of packing? Leave it to us. We bring all the materials and pack everything safely, ready for moving day — antiques and awkward items included.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 4v16"/></svg></div>
+            <h3>Storage, sorted</h3>
+            <p>Long-term containerised or short-term self storage, all arranged for you through trusted partners such as Big Yellow. As much space as you need, for as long as you need it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section section--mist" id="services">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="eyebrow">Our services</p>
+          <h2>Everything you need to move, in one team.</h2>
+          <p>From a single item to a full five-bed house, plus packing, materials and storage — we've got it covered.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="svc reveal">
+            <div class="svc__photo"><img src="images/little1.jpg" alt="The Little Removals Company branded Luton van parked ready for a house move." loading="lazy" /></div>
+            <div class="svc__body">
+              <span class="svc__label">House &amp; office removals</span>
+              <h3>Removals for any size of move</h3>
+              <p>Midi, transit or jumbo Luton — our vans handle any job, large or small. Some of the lowest prices in the region, charged from the moment we arrive to the moment we finish. Local or nationwide.</p>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="svc__photo"><img src="images/pexels-rdne-7464477.jpg" alt="A couple smiling as they carry labelled moving boxes through their new home." loading="lazy" /></div>
+            <div class="svc__body">
+              <span class="svc__label">Packing service</span>
+              <h3>Let our team pack for you</h3>
+              <p>Careful, experienced packers wrap and box everything using the right materials — antiques and oversized items included.</p>
+              <ul class="svc__prices">
+                <li>2-bed flat <b>from £100</b></li>
+                <li>2-bed house incl. garage <b>from £150</b></li>
+                <li>3-bed house incl. garage <b>from £200</b></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="svc__photo"><img src="images/IMG_6778-640x480.jpg" alt="A branded removals van beside large wooden containerised storage units in a secure warehouse." loading="lazy" /></div>
+            <div class="svc__body">
+              <span class="svc__label">Storage</span>
+              <h3>Secure long &amp; short-term storage</h3>
+              <p>Can't move in yet, or no room for the bigger furniture? We arrange storage at a great price, using major, secure providers such as Big Yellow.</p>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="svc__photo"><img src="images/the-little-removals-company-30981.webp" alt="The removals van parked on the drive of a large country house, ready to load." loading="lazy" /></div>
+            <div class="svc__body">
+              <span class="svc__label">Packing materials</span>
+              <h3>Materials delivered free</h3>
+              <p>Packing yourself? We'll deliver boxes, bubble wrap and wrapping tissue straight to your door, free of charge — as much or as little as you need, plus friendly advice on packing it safely.</p>
+            </div>
+          </article>
+        </div>
+
+        <ul class="extras reveal" aria-label="Also available">
+          <li class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Antique furniture &amp; effects</li>
+          <li class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Moves to the Republic of Ireland</li>
+          <li class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Final clean-up &amp; carpet cleaning</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== PRICE PROMISE ===================== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="promise reveal">
+          <div class="promise__badge"><span>Our</span><b>Price</b><span>Promise</span></div>
+          <div>
+            <h3>Found a cheaper quote? We'll do our best to beat it.</h3>
+            <p>We keep our prices genuinely competitive. Get a cheaper written quote from another professional removals firm and we'll do our very best to beat it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRICES ===================== -->
+    <section class="section section--mist" id="prices">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="eyebrow">Prices</p>
+          <h2>Simple, honest hourly rates.</h2>
+          <p>No hidden surprises — charged depot to depot, with the rate confirmed in writing before your move.</p>
+        </div>
+
+        <div class="prices-layout">
+          <div class="reveal">
+            <table class="price-table">
+              <caption>Hourly rates</caption>
+              <thead>
+                <tr><th scope="col">Vans &amp; crew</th><th scope="col">Local</th><th scope="col">Travel</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1 van, 2 crew</td><td class="num">£75/hr</td><td class="num">£85/hr</td></tr>
+                <tr><td>1 van, 3 crew</td><td class="num">£85/hr</td><td class="num">£95/hr</td></tr>
+                <tr><td>2 vans, 3 crew</td><td class="num">£115/hr</td><td class="num">£125/hr</td></tr>
+                <tr><td>2 vans, 4 crew</td><td class="num">£125/hr</td><td class="num">£130/hr</td></tr>
+                <tr><td>3 vans, 4 crew</td><td class="num">£140/hr</td><td class="num">£145/hr</td></tr>
+                <tr class="is-foot"><td>Extra crew member</td><td class="num" colspan="2">+£10/hr</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="price-notes reveal">
+            <div class="note-card">
+              <h4>Good to know</h4>
+              <ul>
+                <li>Prices are charged depot to depot.</li>
+                <li>Minimum hire: 3 hours Saturday · 4 hours Sunday · 6 hours Friday, then added in 15-minute increments.</li>
+                <li>Your hourly rate is confirmed in your email contract; the estimate and final bill are based on the details you give us.</li>
+              </ul>
+            </div>
+
+            <details class="acc">
+              <summary>Fuel surcharge by area <span class="plus" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+              <div class="acc__body">
+                <p style="margin-bottom:.6rem">A small surcharge per vehicle, per day, depending on your postcode:</p>
+                <ul>
+                  <li>£25 — GL1–GL4, GL50–GL53</li>
+                  <li>£30 — GL5–GL12, GL20, GL54–GL56</li>
+                  <li>£40 — GL13–GL18, all WR postcodes</li>
+                  <li>£60 — SN, OX, B, CV, NP postcodes</li>
+                  <li>£90 — long-distance moves</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="acc">
+              <summary>Minimum hire by area <span class="plus" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+              <div class="acc__body">
+                <ul>
+                  <li>Central Cheltenham &amp; Glos (GL50–53, GL1–4): 3hr Sat · 4hr Sun · 6hr Fri</li>
+                  <li>Cotswolds (GL54–56): 4hr · 6hr Fri</li>
+                  <li>Stroud &amp; around (GL5, 6, 10, 11): 4hr · 6hr Fri</li>
+                  <li>Bristol, Birmingham, Cirencester, Swindon etc: 5hr · 6hr Fri</li>
+                  <li>Tewkesbury (GL20): 4hr · 6hr Fri</li>
+                  <li>Worcester (WR): 4hr · 6hr Fri</li>
+                  <li>Oxford &amp; Rugby (OX, CV): 6hr minimum</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="split reveal">
+          <div class="split__media">
+            <img src="images/little1.jpg" alt="The Little Removals Company van, signwritten with the company name and phone numbers." loading="lazy" />
+            <span class="tag">Family-run since day one</span>
+          </div>
+          <div class="split__body">
+            <p class="eyebrow">About us</p>
+            <h2>Relax — you're in safe hands.</h2>
+            <p class="lead">We're a family-owned removals company with traditional values: personal service, genuine care, and a team that listens.</p>
+            <p>Moving house should be exciting, not stressful — so we make sure yours goes smoothly, with your belongings arriving in perfect condition. Whether you're moving two streets away or halfway across the country, our expert team handles it, including antique furniture, delicate effects and regular moves to the Republic of Ireland.</p>
+            <ul class="proof-points">
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg> <span><strong>Fully insured</strong> — comprehensive Goods in Transit plus full public and employer's liability cover.</span></li>
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> <span><strong>40 years of experience</strong> — premium removal services honed over decades.</span></li>
+            </ul>
+            <a class="btn btn--dark" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section class="section section--mist" id="reviews">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="eyebrow">Reviews</p>
+          <h2>What our customers say.</h2>
+          <p>Real reviews from real moves across Cheltenham, Gloucestershire and beyond.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Stewart, Ben and Martin were all brilliant — moved like lightning, frighteningly strong, polite and considerate. The price was incredibly good compared with other companies. I'd recommend them to anyone.</blockquote>
+            <figcaption><span class="avatar">JH</span> John Harris</figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>We had several quotes from large premium firms — the little removal company was without doubt the most responsive and pleasant. Chris and his team arrived on the dot, packed instantly to keep the charge low, even refused to stop for a coffee. Not a single scratch — and we saved £400 versus a rival quote.</blockquote>
+            <figcaption><span class="avatar">GS</span> Gary Slator</figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>I cannot praise them enough. Efficient and very professional — Rob and Rich were brilliant on the day. Couldn't fault them. Happy customer!</blockquote>
+            <figcaption><span class="avatar">HR</span> Helen Randall</figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Arrived on time, packed the day before and marked every box with its room. Crockery well wrapped — no breakages. Two vans expertly packed, the old grandfather clock really well wrapped, everything put in the rooms as requested. We'd use them again.</blockquote>
+            <figcaption><span class="avatar">DF</span> Desmond Fry</figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>We were disorganised, but the lads just got stuck in. They grafted non-stop without complaint — even when the lift packed up and they used the stairs from the 7th floor! Highly recommended.</blockquote>
+            <figcaption><span class="avatar">SJ</span> Steve Jukes</figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>A real find. Within a week the move was planned, organised and completed. Every staff member was polite, helpful and efficient. No doubt we'll use them again.</blockquote>
+            <figcaption><span class="avatar">MM</span> Michael Martin</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MOVING TIPS ===================== -->
+    <section class="section" id="tips">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="eyebrow">Moving tips</p>
+          <h2>Our guide to a smooth move.</h2>
+          <p>Four decades of moving days, distilled into ten friendly pointers.</p>
+        </div>
+
+        <div class="tips">
+          <details class="tip reveal"><summary>Book early <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">Reserve a provisional date and tell us if it changes — we'll move things around to suit you. All we ask is 48 hours' notice.</div></details>
+
+          <details class="tip reveal"><summary>Lighten the load <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">Moving is the perfect excuse for a clear-out. No space right now? We can arrange containerised storage so you don't have to make that call.</div></details>
+
+          <details class="tip reveal"><summary>Decide who's packing <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">We can do everything — pack, move and unpack — or just the delicate items if you'd prefer a part-pack. Packing yourself? Label well: the better the labelling, the quicker the move. If it fits in a box, box it.</div></details>
+
+          <details class="tip reveal"><summary>Check your insurance <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">We carry the industry-standard £40 limited liability per item, easily extended for little cost. But check your home insurance first — nine times out of ten you're already covered. Why pay twice?</div></details>
+
+          <details class="tip reveal"><summary>Flag the unexpected <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">Tell us about unusual access, big or awkward items, and long or difficult carries. We've seen it all — a heads-up just makes the day smoother.</div></details>
+
+          <details class="tip reveal"><summary>Sort parking &amp; permits <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">Our Luton vans take about two car spaces. The closer we can park, the quicker the move — ask neighbours to save a spot, and arrange any permits in advance. Steep or narrow drive? Just let us know.</div></details>
+
+          <details class="tip reveal"><summary>Keep the brews coming <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">The team will crack straight on, but the odd cup of tea (Yorkshire — or Barry's if we're lucky!) and a sugary biscuit go a long way. They'll eat and drink on the move.</div></details>
+
+          <details class="tip reveal"><summary>Leave it to the team <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">They're experienced and happy to get on with it — just give clear directions to the driver where needed.</div></details>
+
+          <details class="tip reveal"><summary>Do a final sweep <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">Once everything's loaded, walk the property to check nothing's left. Remember the loaded van travels a little slower than a car — if that's around 12–2pm, it's a great time to head off for key collection.</div></details>
+
+          <details class="tip reveal"><summary>Almost time for that bottle of wine <span class="chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="tip__body">Unloading is quicker — only you know where everything goes, and changing your mind is no problem. The team will shift and place things until you're happy. Then relax… (the kettle should be in a clearly labelled box!).</div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FINAL CTA ===================== -->
+    <section class="cta-band">
+      <div class="wrap">
+        <h2 class="reveal">Ready for a smooth, stress-free move?</h2>
+        <p class="reveal">Call us for friendly advice and a free, no-obligation quote — we can even call you straight back.</p>
+        <div class="cta-band__actions reveal">
+          <a class="btn btn--primary btn--lg" href="#contact">Get a free quote</a>
+          <a class="btn btn--ghost btn--lg" href="tel:+441242650110">Call 01242 650110</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT / QUOTE ===================== -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <p class="eyebrow">Get a quote</p>
+            <h2>Get your free, no-obligation quote.</h2>
+            <p>Give us a call for friendly advice on your move — we can call you straight back. Or fill in the form and we'll get back to you fast.</p>
+            <div class="contact-list">
+              <a href="tel:+441242650110">
+                <span class="ci-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                <span><span class="ci-k">Office</span><span class="ci-v">01242 650110</span></span>
+              </a>
+              <a href="tel:+447553481066">
+                <span class="ci-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+                <span><span class="ci-k">Mobile</span><span class="ci-v">07553 481066 · 07399 248282</span></span>
+              </a>
+              <address>
+                <span class="ci-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <span><span class="ci-k">Visit us</span><span class="ci-v">Unit 2 Fairview Court, Fairview Road, Cheltenham, Gloucestershire, GL52 2EX</span></span>
+              </address>
+            </div>
+          </div>
+
+          <div class="form-card reveal">
+            <form id="quoteForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Name <span class="req">*</span></label>
+                  <input id="name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email <span class="req">*</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" required />
+                </div>
+                <div class="field">
+                  <label for="phone">Telephone <span class="req">*</span></label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+                </div>
+                <div class="field">
+                  <label for="date">Approx. removal date</label>
+                  <input id="date" name="date" type="text" placeholder="e.g. late July" />
+                </div>
+                <div class="field full">
+                  <label for="from">Moving from (address &amp; postcode) <span class="req">*</span></label>
+                  <input id="from" name="from" type="text" required />
+                </div>
+                <div class="field full">
+                  <label for="to">Moving to (address &amp; postcode) <span class="req">*</span></label>
+                  <input id="to" name="to" type="text" required />
+                </div>
+                <div class="field full">
+                  <label for="size">Size of property &amp; any larger / difficult items (e.g. piano?)</label>
+                  <textarea id="size" name="size"></textarea>
+                </div>
+                <div class="field full">
+                  <label for="access">Any access issues? (long walk, heavy items to 2nd/3rd floor?)</label>
+                  <textarea id="access" name="access"></textarea>
+                </div>
+                <div class="field full">
+                  <label for="notes">Any additional information</label>
+                  <textarea id="notes" name="notes"></textarea>
+                </div>
+              </div>
+              <button class="btn btn--primary btn--lg" type="submit">Get a free quote</button>
+              <p class="form-note">No obligation — we'll reply with a friendly, tailored quote.</p>
+            </form>
+
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="tick" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></div>
+              <h3>Quote request sent</h3>
+              <p>Thanks — we've got your details and will be in touch very soon. Need us sooner? Call <a href="tel:+441242650110" style="color:var(--green-deep);font-weight:600">01242 650110</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__logo">
+          <img src="images/logo1.png" alt="The Little Removals Company logo" width="1342" height="487" />
+          <p>Friendly, family-run removals specialists serving Cheltenham, Gloucestershire and the wider South West — with 40 years of experience.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer__links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#prices">Prices</a></li>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#tips">Moving tips</a></li>
+            <li><a href="#contact">Get a quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <div class="footer__contact">
+            <a href="tel:+441242650110">Office: 01242 650110</a>
+            <a href="tel:+447553481066">Mobile: 07553 481066 · 07399 248282</a>
+            <span>Unit 2 Fairview Court, Fairview Road,<br />Cheltenham, Gloucestershire, GL52 2EX</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span id="year">2026</span> The Little Removals Company. All rights reserved.</span>
+        <span>Family-run · Fully insured · Move Assured members</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
